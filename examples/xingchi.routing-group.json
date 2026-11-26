@@ -1,5 +1,5 @@
 {
-  "id": "group/xingchi-gpt",
+  "id": "xingchi-gpt",
   "name": "星驰 GPT 独立压缩",
   "members": [
     "api/gpt-6.1-sol",
